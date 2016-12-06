@@ -1,4 +1,4 @@
-This is an ongoing effort to compile a list of firmware names used on each popular ESC. It will allow averages users not to deal with cryptic names like **A-H-20**, which is definitely not good as a "presentation" layer.
+This is an ongoing effort to compile a list of firmware names used on each popular ESC. It will allow average users not to deal with cryptic names like **A-H-20**, which is definitely not good as a "presentation" layer.
 Some ESCs may and will have the same firmware code due to hardware similarities, but it's still better to have a list of possible names than a faceless code like **A-H-20**.
 
 | Code | ESC Names |
