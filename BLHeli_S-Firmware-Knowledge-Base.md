@@ -6,7 +6,13 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | G-L-30 | Cicada/RacerStar v1 30A |
 | G-H-30 | Cicada/RacerStar v2 30A |
 | B-H-0  | Emax Lightning S 35A |
-| J-H-15 | Airbot BumpBee_S 30A |
+| J-H-15 | Airbot BumpBee_S 30A | (Get hot on 15, J-H-(50/70) recommended)
 | A-H-70 | DYS XS20A, DYS XSC20A |
 | A-H-30 | DYS XS30A |
 | A-H-20 | ZTW Blheli_S 30A |
+| C-H-20 | Aikon 20a |
+| C-H-15 | Aikon 30a v1 |
+| C-H-25 | Aikon 30a v2 |
+| F-H-0  | TBS 25a |
+
+
