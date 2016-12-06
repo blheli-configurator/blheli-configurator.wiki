@@ -1,6 +1,8 @@
 This is an ongoing effort to compile a list of firmware names used on each popular ESC. It will allow average users not to deal with cryptic names like **A-H-20**, which is definitely not good as a "presentation" layer.
 Some ESCs may and will have the same firmware code due to hardware similarities, but it's still better to have a list of possible names than a faceless code like **A-H-20**.
 
+**Please strive to add full official name of ESC, as specified by manufacturer. Do not omit Amp rating, version (if present) and other attributes.**
+
 | Code | ESC Names |
 |------|-----------|
 | G-L-30 | Sunrise Cicada/RacerStar v1 20A/30A (single & 4in1) |
