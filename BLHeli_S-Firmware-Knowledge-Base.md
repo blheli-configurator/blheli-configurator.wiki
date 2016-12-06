@@ -15,7 +15,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | A-H-15 | FVT LittleBee_S 30A | |
 | A-H-70 | DYS XS20A, DYS XSC20A | |
 | A-H-30 | DYS XS30A | |
-| A-H-20 | Racerstar MS25A | |
+| A-H-20 | RacerStar MS15A, RacerStar MS25A, RacerStar MS35A | |
 | A-H-20 | ZTW Flash 30A | |
 | C-H-20 | Spedix ES20A | |
 | C-H-20 | Aikon SEFM 20A | |
