@@ -20,8 +20,10 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | A-H-20 | RacerStar MS15A, RacerStar MS25A, RacerStar MS35A | |
 | A-H-20 | ZTW Flash 30A | |
 | C-H-20 | Spedix ES20A | |
+| C-H-15 | Spedix ES30HV | |
 | C-H-20 | Aikon SEFM 20A | |
 | C-H-15 | Aikon SEFM v1 30A | |
+| C-H-15 | Aikon SEFM 30A HV | |
 | C-H-25 | Aikon SEFM v2 30A | |
 | F-H-0  | TBS BulletProof 25A | |
 | L-H-0  | BeeRotor BS20A | |
