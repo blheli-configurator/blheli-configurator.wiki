@@ -12,6 +12,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | J-H-70 | Airbot BumpBee_S 30A | community |
 | J-H-90 | 30A Super RacerBee BLHeli_S | |
 | A-H-15 | FVT LittleBee_S 20A | |
+| A-H-15 | FVT LittleBee_S 30A | |
 | A-H-70 | DYS XS20A, DYS XSC20A | |
 | A-H-30 | DYS XS30A | |
 | A-H-20 | ZTW Flash 30A | |
