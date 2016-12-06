@@ -8,7 +8,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | G-L-30 | Sunrise Cicada/RacerStar v1 20A/30A (single & 4in1) |
 | G-H-30 | Sunrise Cicada/RacerStar v2 20A/30A (single & 4in1) |
 | B-H-0  | Emax Lightning S 35A |
-| J-H-15 | Airbot BumpBee_S 30A | (Get hot on 15, J-H-(50/70) recommended)
+| J-H-70 | Airbot BumpBee_S 30A |
 | J-H-90 | 30A Super RacerBee BLHeli_S |
 | A-H-15 | FVT LittleBee_S 20A|
 | A-H-70 | DYS XS20A, DYS XSC20A |
@@ -18,3 +18,4 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | C-H-15 | Aikon SEFM v1 30A |
 | C-H-25 | Aikon SEFM v2 30A |
 | F-H-0  | TBS BulletProof 25A |
+| L-H-0  | BeeRotor BS20A |
