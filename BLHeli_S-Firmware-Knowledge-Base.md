@@ -9,3 +9,4 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | J-H-15 | Airbot BumpBee_S 30A |
 | A-H-70 | DYS XS20A, DYS XSC20A |
 | A-H-30 | DYS XS30A |
+| A-H-20 | ZTW Blheli_S 30A |
