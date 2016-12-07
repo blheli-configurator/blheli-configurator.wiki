@@ -12,13 +12,14 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Emax Lightning S 35A | B-H-0 | |
 | Airbot BumpBee_S 30A | J-H-15 | myairbot.com |
 | Airbot BumpBee_S 30A | J-H-70 | community |
-| 30A Super RacerBee BLHeli_S | J-H-90 | |
+| Super RacerBee 30A | J-H-90 | |
 | FVT LittleBee_S 20A | A-H-15 | |
 | FVT LittleBee_S 30A | A-H-15 | |
 | DYS XS20A, DYS XSC20A | A-H-70 | |
 | DYS XS30A | A-H-30 | |
 | RacerStar MS15A, RacerStar MS25A, RacerStar MS35A | A-H-20 | |
 | ZTW Flash 30A | A-H-20 | |
+| HobbyWing XRotor Micro 30A | A-H-50 | |
 | Spedix ES20A | C-H-20 | |
 | Spedix ES30HV | C-H-15 | |
 | Aikon SEFM 20A | C-H-20 | |
