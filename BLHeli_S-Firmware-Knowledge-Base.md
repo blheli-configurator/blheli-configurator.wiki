@@ -9,6 +9,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | RacerStar v1 RS20A, RacerStar v1 RS30A | G-L-30 | |
 | Sunrise Cicada v2 20A, Sunrise Cicada v2 30A | G-H-30 | |
 | RacerStar v2 RS20A, RacerStar v2 RS30A | G-H-30 | |
+| Lumenier 35A | G-H-30 | |
 | Emax Lightning S 35A | B-H-0 | |
 | Airbot BumpBee_S 30A | J-H-15 | myairbot.com |
 | Airbot BumpBee_S 30A | J-H-70 | community |
