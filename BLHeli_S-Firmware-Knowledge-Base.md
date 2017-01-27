@@ -6,7 +6,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | ESC Names | Code | Source |
 |-----------|------|--------|
 | Sunrise Cicada v1 20A, Sunrise Cicada v1 30A | G-L-30 | |
-| RacerStar v1 RS20A, RacerStar v1 & v2 RS30A | G-L-30 | |
+| RacerStar v1 RS20A, RacerStar v1 RS30A, RacerStar Lite RS30A | G-L-30 | |
 | Sunrise Cicada v2 20A, Sunrise Cicada v2 30A | G-H-30 | |
 | RacerStar v2 RS20A, RacerStar v2 RS30A | G-H-30 | |
 | Lumenier 35A | G-H-30 | |
