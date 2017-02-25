@@ -32,3 +32,4 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | DAL RC BS25A | F-H-40 | |
 | BeeRotor BS20A | L-H-0 | |
 | Eachine BLHELI_S 20A | C-H-15 |Wizard X220|
+| Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
