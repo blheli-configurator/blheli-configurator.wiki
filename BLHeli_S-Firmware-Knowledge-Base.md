@@ -30,6 +30,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Aikon SEFM 30A HV | C-H-25 | |
 | TBS BulletProof 25A | F-H-0 | |
 | DAL RC BS25A | F-H-40 | |
+|Minicube 10A BLHELI_S 4 in 1 ESC Dshot600 | F-H-40 | Banggood, Eachine Aurora 90 |
 | BeeRotor BS20A | L-H-0 | |
 | Eachine BLHELI_S 20A | C-H-15 |Wizard X220|
 | Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
