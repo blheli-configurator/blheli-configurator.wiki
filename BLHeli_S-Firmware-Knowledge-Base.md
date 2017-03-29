@@ -27,6 +27,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Aikon SEFM 20A | C-H-20 | |
 | Aikon SEFM v1 30A | C-H-15 | |
 | Aikon SEFM v2 30A | C-H-25 | |
+| Aikon SEFM v3 30A | C-H-40 | |
 | Aikon SEFM 30A HV | C-H-25 | |
 | TBS BulletProof 25A | F-H-0 | |
 | DAL RC BS25A | F-H-40 | |
