@@ -10,6 +10,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Sunrise Cicada v2 20A, Sunrise Cicada v2 30A | G-H-30 | |
 | RacerStar v2 RS20A, RacerStar v2 RS30A | G-H-30 | |
 | Racerstar RS30x4 30A 4in1 with 5V 3A SBEC | G-H-30 | [Banggood](http://www.banggood.com/Racerstar-RS30x4-30A-Blheli_S-2-4S-4-in-1-Brushless-ESC-with-5V-3A-SBEC-for-FPV-Racing-p-1119836.html) |
+| RacerStar Labs 28A | F-H-40 | [Banggood](http://www.banggood.com/4PCS-Racerstar-Labs-28A-28amp-2-5S-Dshot600-Ready-ESC-BLHeli_S-16_5-BB2-Supports-Dshot300-Dshot150-p-1139329.html) |
 | Lumenier 35A | G-H-30 | |
 | Emax Lightning S 35A | B-H-0 | |
 | Airbot BumpBee_S 30A | J-H-15 | myairbot.com |
