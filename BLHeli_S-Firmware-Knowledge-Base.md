@@ -22,6 +22,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | FVT LittleBee_S Spring 30A | A-H-25 | | Amazon.com
 | DYS XS20A, DYS XSC20A | A-H-70 | |
 | DYS XS30A | A-H-30 | |
+| DYS XSD30A | A-H-30 | |
 | RacerStar MS15A, RacerStar MS25A, RacerStar MS35A | A-H-20 | |
 | ZTW Flash 30A | A-H-20 | |
 | HobbyWing XRotor Micro 30A | A-H-50 | |
