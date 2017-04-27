@@ -5,6 +5,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 
 | ESC Names | Code | Source |
 |-----------|------|--------|
+|Turnigy MultiStar 40A BLHeli-S Rev 16 (Cicada 40A clone) | G-H-30 | [Hobbyking](https://hobbyking.com/en_us/catalog/product/view/id/62481/s/turnigy-multistar-40a-blheli-s-rev-16-esc-opto) |
 | Sunrise Cicada v1 20A, Sunrise Cicada v1 30A | G-L-30 | |
 | RacerStar v1 RS20A, RacerStar v1 RS30A, RacerStar Lite RS30A | G-L-30 | |
 | Sunrise Cicada v2 20A, Sunrise Cicada v2 30A | G-H-30 | |
