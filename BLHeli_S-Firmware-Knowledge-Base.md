@@ -20,6 +20,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | FVT LittleBee_S 20A | A-H-15 | |
 | FVT LittleBee_S 30A | A-H-15 | |
 | FVT LittleBee_S Spring 30A | A-H-25 | | Amazon.com
+| FVT LittleBee_Spring 40A | R-H-15 | |
 | DYS XS20A, DYS XSC20A | A-H-70 | |
 | DYS XS30A | A-H-30 | |
 | DYS XSD30A | A-H-30 | |
