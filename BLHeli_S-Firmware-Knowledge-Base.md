@@ -10,7 +10,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 
 **Please strive to add full official name of ESC, as specified by manufacturer. Do not omit Amp rating, version (if present) and other attributes.**
 
-| ESC Names | Code | Source |
+| ESC Names | Firmware Code | Source |
 |-----------|------|--------|
 |Turnigy MultiStar 40A BLHeli-S Rev 16 (Cicada v2 40A clone) | G-H-30 | [Hobbyking](https://hobbyking.com/en_us/catalog/product/view/id/62481/s/turnigy-multistar-40a-blheli-s-rev-16-esc-opto) |
 | Sunrise Cicada v1 20A, Sunrise Cicada v1 30A | G-L-30 | |
