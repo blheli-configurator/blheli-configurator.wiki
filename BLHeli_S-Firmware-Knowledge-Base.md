@@ -1,6 +1,13 @@
 This is an ongoing effort to compile a list of firmware names used on each popular ESC. It will allow average users not to deal with cryptic names like **A-H-20**, which is definitely not good as a "presentation" layer.
 Some ESCs may and will have the same firmware code due to hardware similarities, but it's still better to have a list of possible names than a faceless code like **A-H-20**.
 
+### Naming convention ### 
+* The first letter denotes the pinout of the Micro controller (MCU) on the ESC. Currently A,B,C,D,E,F,G
+* The second letter is the MCU clock speed. L for 24MHz, H for 48Mhz
+* The two numbers denote the MOSFET switching deadtime, if the FET has adaptive switching then 00 is used
+* The REV is the actual code version, the bigger the number the more recent the code is.
+[Source](http://blog.dronetrest.com/what-is-blheli_s-and-why-is-it-better/)
+
 **Please strive to add full official name of ESC, as specified by manufacturer. Do not omit Amp rating, version (if present) and other attributes.**
 
 | ESC Names | Code | Source |
