@@ -50,3 +50,9 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
 | Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
 | Eachine 20A BLHELI_S  ESC | G-L-30 | [Wizard x220 ARF (F3)](https://www.aliexpress.com/item/Eachine-Wizard-X220-FPV-Racing-Drone-Blheli-S-F3-6DOF-2205-2300KV-Motors-5-8G-48CH/32756501869.html)
+| Flycolor Raptor BLS-Pro 15A | G-H-30 | |
+| Flycolor Raptor BLS-Pro 20A | A-H-30 | |
+| Flycolor Raptor BLS-Pro 30A | A-H-30 | |
+| Flycolor Raptor BLS-Pro 50A | A-H-30 | |
+| Flycolor Raptor S-Tower 30A/20A  | A-H-30 | |
+
