@@ -47,8 +47,7 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 |Minicube 10A BLHELI_S 4 in 1 | F-H-40 | [Eachine Aurora90](http://www.banggood.com/Eachine-Aurora-90-90mm-Mini-FPV-Racing-Drone-BNF-wF3-OSD-10A-BLheli_S-Dshot600-5_8G-25MW-48CH-VTX-p-1114799.html) |
 | BeeRotor BS20A | L-H-0 | |
 | Eachine BLHELI_S 20A, Fairy-20A | C-H-15 |Wizard X220, [Banggood](https://www.banggood.com/en/Eachine-Falcon-250-Flycolor-Fairy-20A-ESC-Electronic-Speed-Controller-p-1040714.html)|
-| Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
-| Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-15 | Wizard X220 
+| Eachine BLHELI_S 20A EFM8B-20A-4S-V1.2 | G-L-20 | Wizard X220 
 | Eachine 20A BLHELI_S  ESC | G-L-30 | [Wizard x220 ARF (F3)](https://www.aliexpress.com/item/Eachine-Wizard-X220-FPV-Racing-Drone-Blheli-S-F3-6DOF-2205-2300KV-Motors-5-8G-48CH/32756501869.html)
 | Flycolor Raptor BLS-Pro 15A | G-H-30 | |
 | Flycolor Raptor BLS-Pro 20A | A-H-30 | |
