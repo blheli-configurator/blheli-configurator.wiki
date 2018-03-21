@@ -54,4 +54,4 @@ Some ESCs may and will have the same firmware code due to hardware similarities,
 | Flycolor Raptor BLS-Pro 30A | A-H-30 | |
 | Flycolor Raptor BLS-Pro 50A | A-H-30 | |
 | Flycolor Raptor S-Tower 30A/20A  | A-H-30 | |
-
+| Racerstar StarF3S 30A BL_S 4 In 1 ESC 5V BEC w/ F3 Flight Controller AIO OSD BEC Current Sensor | | [Racerstar](http://www.racerstar.com/Racerstar-StarF3S-30A-BL_S-4-In-1-ESC-5V-BEC-w-or-F3-Flight-Controller-AIO-OSD-BEC-Current-Sensor-p-163.html) , [Banggood](https://www.banggood.com/Racerstar-StarF3S-30A-BL_S-4-In-1-ESC-5V-BEC-w-F3-Flight-Controller-AIO-OSD-BEC-Current-Sensor-p-1157101.html?rmmds=search&cur_warehouse=CN)|
